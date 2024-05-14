@@ -1,1 +1,1 @@
-Welcome to the SoC-Infotech wiki!
+Welcome to the Simple-Website Wiki! This is the Wiki for team KVN made by Kyle A. Chisholm, our team includes, me Kyle A. Chisholm (CEO/Accountant), Neri I. J. West (Lead Developer), and Varun Wadwa (Security Developer).
